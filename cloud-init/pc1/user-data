@@ -1,0 +1,19 @@
+#cloud-config
+hostname: pc1
+users:
+  - name: lab
+    groups: [sudo]
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: false
+    passwd: '<SHA-512 hash: mkpasswd -m sha-512>'
+    ssh_authorized_keys: ['<your public SSH key>']
+ssh_pwauth: true
+write_files:
+  - path: /etc/hosts
+    append: true
+    content: |
+      10.0.0.1 pc1
+      10.0.0.2 pc2
+runcmd:
+  - [ sh, -c, "echo pc1 pronto - $(hostname -I) > /dev/ttyS0" ]
