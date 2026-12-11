@@ -134,7 +134,6 @@ WARNING: cloud-config failed schema validation!
 |---|---|
 | `.md5sum: could not detect image type` | GNS3 creates a checksum file next to each image and then tries to read it as an image |
 | `Docker connection error ... docker.sock` | On project stop/delete, GNS3 tries to clean Docker containers even with no Docker nodes |
-| `AI Copilot / MCP dependencies not installed` | Optional GNS3 features not installed |
 
 ## Summary
 
