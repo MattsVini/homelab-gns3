@@ -1,0 +1,6 @@
+version: 2
+ethernets:
+  lan:
+    match:
+      name: "en*"
+    addresses: [10.0.0.2/24]
