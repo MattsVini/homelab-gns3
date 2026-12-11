@@ -1,0 +1,6 @@
+secrets/lab.env
+keys/
+images/
+gns3-data/
+logs/
+gns3_server.conf

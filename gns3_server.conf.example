@@ -1,0 +1,8 @@
+[Server]
+host = 127.0.0.1
+port = 3080
+images_path = ./gns3-data/images
+projects_path = ./gns3-data/projects
+configs_path = ./gns3-data/configs
+report_errors = False
+ubridge_path = ubridge
